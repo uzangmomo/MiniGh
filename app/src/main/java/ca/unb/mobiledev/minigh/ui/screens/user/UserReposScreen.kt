@@ -13,6 +13,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import ca.unb.mobiledev.minigh.domain.model.Repo
 import ca.unb.mobiledev.minigh.ui.state.UiState
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun UserReposScreen(
     login: String,
