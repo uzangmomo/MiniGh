@@ -38,7 +38,8 @@ class MainActivity : ComponentActivity() {
 
                         composable(Routes.USER_REPOS) { backStackEntry ->
                             val login = backStackEntry.arguments?.getString("login").orEmpty()
-                            UserReposScreen(login = login)
+                            UserReposScreen(login = login,
+                                onBack = { navController.popBackStack()})
                         }
                     }
                 }
