@@ -21,7 +21,8 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             MiniGHTheme {
-                Surface(color = MaterialTheme.colorScheme.background) {
+                //Surface(color = MaterialTheme.colorScheme.background) {
+                ca.unb.mobiledev.minigh.ui.components.RetroBackdrop {
                     val navController = rememberNavController()
 
                     NavHost(
